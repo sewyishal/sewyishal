@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360">
+  <title>sewyishal — building for the web</title>
+  <rect width="1280" height="360" fill="#102e2c"/>
+  <path d="M790 360L1030 0H1280V360Z" fill="#173d39"/>
+  <circle cx="1070" cy="180" r="176" fill="#1e5048"/>
+  <circle cx="1070" cy="180" r="137" fill="none" stroke="#d8bd80" stroke-width="2" opacity=".8"/>
+  <circle cx="1070" cy="180" r="112" fill="none" stroke="#d8bd80" stroke-width="1" opacity=".55"/>
+  <path d="M1070 49L1201 180L1070 311L939 180Z" fill="none" stroke="#d8bd80" stroke-width="2" opacity=".75"/>
+  <text x="1070" y="220" text-anchor="middle" fill="#f4f0e4" font-family="Georgia,serif" font-size="112">S</text>
+  <text x="76" y="72" fill="#d8bd80" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">SELECTED WORK / GITHUB</text>
+  <text x="72" y="183" fill="#f4f0e4" font-family="Georgia,serif" font-size="92">sewyishal</text>
+  <text x="76" y="239" fill="#c3d8ce" font-family="Arial,sans-serif" font-size="27">Building thoughtful things for the web.</text>
+  <path d="M76 282H180" stroke="#d8bd80" stroke-width="3"/>
+  <text x="198" y="289" fill="#d8bd80" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">INTERFACES / APIS / IDEAS</text>
+</svg>
